@@ -1,0 +1,28 @@
+﻿# Python
+venv/
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Data and outputs
+CMA_GD_Data/
+Output/
+Logs/
+Models/
+WRF_Model/
+Software/
+hw1/data/
+hw1/output/
+
+# Large archives
+*.tar.gz
+*.zip
+*.7z
+*.exe
+*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
